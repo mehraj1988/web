@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ),
   title: "Mehraj Shaikh | AI Video & Creative Technologist Portfolio",
   description:
-    "Premium portfolio for Mehraj Shaikh, Senior Creative Technologist specializing in AI video, generative content, production leadership and workflow systems.",
+    "Premium portfolio for Mehraj Shaikh, Senior Manager, AI Video & Creative Technology, specializing in AI video, generative content, production leadership and workflow systems.",
   keywords: [
     "Mehraj Shaikh",
     "AI Video",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mehraj Shaikh | AI Video & Generative Content",
     description:
-      "Senior Creative Technologist portfolio for AI video and generative content leadership roles.",
+      "Portfolio of a Senior Manager, AI Video & Creative Technology, for AI video and generative content leadership roles.",
     images: [`${basePath}/images/hero-character.png`],
   },
 };

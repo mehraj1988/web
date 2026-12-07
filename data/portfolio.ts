@@ -80,7 +80,7 @@ export type RecognitionItem = {
 
 export const person = {
   name: "Mehraj Shaikh",
-  title: "Senior Creative Technologist · AI Video & Generative Content",
+  title: "Senior Manager · AI Video & Creative Technology",
   location: "Mumbai, India",
   email: "shaikh.mehraj@outlook.com",
   phone: "+91 9967 868 954",
@@ -133,9 +133,7 @@ export const currentRole =
 
 export const pastClients = [
   "Reliance Jio",
-  "Meta/Facebook",
-  "Saudi Aramco",
-  "United Nations CDP",
+  "Reliance Industries",
   "Reliance Foundation",
   "JioAds",
 ];
@@ -184,15 +182,15 @@ export const careerTimeline: TimelineItem[] = [
 
 export const education: EducationItem[] = [
   {
-    degree: "PGDM, Media & Advertising",
+    degree: "PGDM (Part-time), Media & Advertising",
     institution: "Welingkar Institute",
   },
   {
     degree: "BMM, Arts, Entertainment & Media",
-    institution: "Mumbai University",
+    institution: "BCCA",
   },
   {
-    degree: "Film/Video Production",
+    degree: "Certificate, Film/Video Production",
     institution: "Scottsdale Community College, USA",
   },
 ];
@@ -220,7 +218,7 @@ export const expertise: ExpertiseItem[] = [
     number: "04",
     title: "Brand Storytelling",
     description:
-      "Corporate films, marketing videos and executive communications for Reliance Jio, Meta, Aramco and UN.",
+      "Corporate films, marketing videos and executive communications for Reliance Industries, Reliance Jio and JioAds.",
   },
   {
     number: "05",
@@ -332,12 +330,12 @@ export const workCategories: WorkCategory[] = [
   {
     number: "05",
     title: "Corporate Films",
-    description: "RIL, Reliance Foundation, Aramco and UN CDP.",
+    description: "RIL and Reliance Foundation.",
   },
   {
     number: "06",
     title: "Marketing & Brand",
-    description: "Jio x Meta, Stree, Zero, JioFiber and MedLab.",
+    description: "Stree, Zero, JioFiber and MedLab.",
   },
   {
     number: "07",
@@ -541,14 +539,6 @@ export const recognition: RecognitionItem[] = [
   {
     title: "Personal-workflow tooling",
     description: "Created tools and scripts that make repurposing, subtitle work and production checks faster.",
-  },
-  {
-    title: "Reliance Jio x Meta",
-    description: "Produced brand storytelling across major platform and product collaboration work.",
-  },
-  {
-    title: "UN CDP & Saudi Aramco",
-    description: "Delivered high-trust corporate film work for institutional and global stakeholders.",
   },
   {
     title: "AI upskilling lead",
